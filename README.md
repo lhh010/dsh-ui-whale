@@ -74,7 +74,7 @@ dsh plugin --profile web add link:/path/to/dsh-ui-whale
 
 | 插件版本 | DSH 快照 | 说明 |
 | --- | --- | --- |
-| `v0.3.39`（默认） | `dsh-v0.1.2-alpha.1 ~ dsh-v0.3.0-rc.3（其间全线）` | 声明支持 dsh-v0.3.0-rc.1 ~ rc.3（2026-12-17 舰队在 rc.3 实机验证：六插件全部 active 零适配；rc.1 起 0.3.0 成为默认安装版，Cordis 4.0.0-rc.12 / Session 职责重拆 / 前端产物加载标准化均不触及本插件注入面） |
+| `v0.3.39`（默认） | `dsh-v0.1.2-alpha.1 ~ dsh-v0.3.0-rc.4（其间全线）` | 声明支持 dsh-v0.3.0-rc.1 ~ rc.4（2026-12-19 舰队在 rc.4 实机验证：自有六插件全部 active 零适配；rc.1 起 0.3.0 成为默认安装版，Cordis 4.0.0-rc.12 / Session 职责重拆 / 前端产物加载标准化均不触及本插件注入面） |
 | `v0.3.38` | `dsh-v0.1.2-alpha.1 ~ dsh-v0.2.2-rc.4（其间全线）` | 声明支持 dsh-v0.2.2-rc.4（补登：该版本发版时已更新 compatibility.json，README 表未同步） |
 | `v0.3.37` | `dsh-v0.1.2-alpha.1 ~ dsh-v0.2.2-rc.2（其间全线）` | 声明支持 dsh-v0.2.2-rc.2（补登：该版本发版时已更新 compatibility.json，README 表未同步） |
 | `v0.3.36` | `dsh-v0.1.2-alpha.1` ~ `dsh-v0.2.2-rc.1`（其间全线） | 声明支持 dsh-v0.2.2-rc.1（舰队升级实机验证，零适配改动） |
